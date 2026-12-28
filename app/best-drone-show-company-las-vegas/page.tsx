@@ -89,6 +89,7 @@ export default function BestDroneShowCompanyPage() {
           </div>
         </section>
 
+        <p className="mt-8 text-center"><Link className="underline underline-offset-4" href="/how-to-choose-a-drone-show-company">Compare three vendors with our buyer’s guide and worksheet</Link></p>
         <section className="mt-16 rounded-3xl border border-white/10 bg-white/5 p-8">
           <h2 className="font-orbitron text-2xl font-bold text-white">Why Event Planners Consider Vegas Drones</h2>
           <p className="mt-4 leading-relaxed text-gray-300">

@@ -1,3 +1,4 @@
+import PriceMatch from "@/components/PriceMatch";
 // app/page.tsx
 // ============================================================
 // VEGAS DRONES — Homepage
@@ -235,7 +236,14 @@ export default function HomePage() {
           </nav>
         </div>
       </section>
+      <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="font-orbitron text-2xl font-bold">Plan your drone show</h2><nav className="mt-6 flex flex-wrap gap-x-8 gap-y-4"><Link className="inline-flex min-h-11 items-center underline underline-offset-4" href="/casino-resort-drone-shows">Casino & resort drone shows</Link>
+<Link className="inline-flex min-h-11 items-center underline underline-offset-4" href="/drone-show-entertainment">Drone show entertainment ideas</Link>
+<Link className="inline-flex min-h-11 items-center underline underline-offset-4" href="/corporate-experiential-marketing">Corporate experiential marketing</Link>
+<Link className="inline-flex min-h-11 items-center underline underline-offset-4" href="/product-launch-drone-shows">Product launch drone shows</Link>
+<Link className="inline-flex min-h-11 items-center underline underline-offset-4" href="/drone-show-environmental-impact">Environmental impact</Link>
+<Link className="inline-flex min-h-11 items-center underline underline-offset-4" href="/how-to-choose-a-drone-show-company">Compare drone show companies</Link></nav></section>
       <RecentShows />
+      <PriceMatch />
 
       <section className="px-5 py-14 sm:px-8 sm:py-20" aria-label="Drone show services">
         <div className="mx-auto max-w-6xl">

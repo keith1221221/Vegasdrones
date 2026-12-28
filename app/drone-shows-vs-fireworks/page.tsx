@@ -121,6 +121,16 @@ export default function DroneShowsVsFireworksPage() {
 
         <section className="mt-16 rounded-3xl border border-white/15 bg-white/5 p-7"><h2 className="font-orbitron text-2xl font-bold">Get a recommendation for your event</h2><p className="mt-4 leading-7 text-gray-300">Send your city, venue address, event date, audience size, budget range, and the moment you want to create. Our Las Vegas-based team travels for events across our service areas. We’ll review the drone-show option and explain the next steps for your site and creative scope.</p><div className="mt-4 flex flex-wrap gap-x-6"><Link href="/see-our-shows" className="inline-flex min-h-11 items-center underline underline-offset-4">Watch our shows</Link><Link href="/weddings" className="inline-flex min-h-11 items-center underline underline-offset-4">Wedding finales</Link><Link href="/corporate-events" className="inline-flex min-h-11 items-center underline underline-offset-4">Corporate events</Link></div></section>
 
+        <section className="mx-auto my-14 max-w-4xl rounded-3xl border border-white/15 bg-white/5 p-6 text-left sm:p-9">
+            <h2 className="font-orbitron text-2xl font-bold text-white">What does each option cost per guest?</h2>
+            <h3 className="mt-6 text-lg font-semibold text-white">Compare complete quotes</h3>
+            <p className="mt-2 leading-7 text-gray-300">Include show design, staffing, closures, cleanup and weather terms. Divide the total by the number of people who can actually see the show. For example, a hypothetical $15,000 production with 3,000 viewers costs $5 per viewer. If only 1,500 have a clear view, that doubles to $10.</p>
+            <h3 className="mt-6 text-lg font-semibold text-white">Can you combine drones and fireworks?</h3>
+            <p className="mt-2 leading-7 text-gray-300">One option is to open with a drone sequence that tells the story of the property, then close with fireworks. Ask both teams to review the site together before you advertise a combined show. Request separate costs and a backup program if one element cannot go ahead.</p>
+            <h3 className="mt-6 text-lg font-semibold text-white">Measure the result</h3>
+            <p className="mt-2 leading-7 text-gray-300">For a <Link className="underline" href="/casino-resort-drone-shows">resort event</Link>, compare attendance and dining revenue with a similar evening. Account for holidays, room occupancy and other promotions before crediting the show for a change.</p>
+          </section>
+<p className="my-8"><Link className="underline" href="/drone-show-environmental-impact">Review environmental evidence and the vendor checklist</Link></p>
         <div className="mt-16 flex flex-wrap justify-center gap-4">
           <Link
             href="/contact?source=drone-shows-vs-fireworks"

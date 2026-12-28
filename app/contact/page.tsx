@@ -1,5 +1,6 @@
 "use client";
 
+import PriceMatch from "@/components/PriceMatch";
 import { useEffect, useState } from "react";
 import Script from "next/script";
 
@@ -226,6 +227,8 @@ export default function Contact() {
         <p className="mt-4 font-semibold text-white">
           {markets[formData.market] ? `Planning a ${markets[formData.market]} show? Include your city and venue so we can review feasibility and travel logistics.` : "Headquartered in Las Vegas. No travel fees for Las Vegas shows. We also travel for events in California, Arizona, Utah, New Mexico, Colorado, Oregon, and Idaho. Travel and logistics are scoped in your quote."}
         </p>
+
+        <PriceMatch contact />
 
         <div className="mt-8 flex justify-center">
           <div className="h-px w-full max-w-xl bg-gradient-to-r from-transparent via-white/20 to-transparent" />

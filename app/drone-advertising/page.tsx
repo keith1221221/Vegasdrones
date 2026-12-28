@@ -172,6 +172,23 @@ export default function DroneAdvertisingPage() {
             </p>
           </section>
 
+          <section className="mx-auto my-14 max-w-4xl rounded-3xl border border-white/15 bg-white/5 p-6 text-left sm:p-9">
+            <h2 className="font-orbitron text-2xl font-bold text-white">How do you measure a drone advertising campaign?</h2>
+            <h3 className="mt-6 text-lg font-semibold text-white"><Link href="/product-launch-drone-shows" className="underline underline-offset-4">Plan the product reveal</Link></h3>
+            <p className="mt-2 leading-7 text-gray-300">For a convention launch, open with a silhouette of the product, reveal its name and end with the booth number. Give the camera crew a preview so the final frame works in a vertical recap as well as a wide shot.</p>
+            <h3 className="mt-6 text-lg font-semibold text-white">Track one audience action</h3>
+            <p className="mt-2 leading-7 text-gray-300">Use a dedicated booking link in the recap and a separate QR code on venue signage. Track demo bookings from each source and remove duplicates. Keep estimated spectators separate from confirmed leads.</p>
+            <h3 className="mt-6 text-lg font-semibold text-white">Calculate cost per qualified lead</h3>
+            <p className="mt-2 leading-7 text-gray-300">Divide campaign costs, including production and media, by qualified leads. A hypothetical $20,000 campaign with 80 qualified leads costs $250 per lead. Compare that figure with other channels using the same qualification rules and follow-up period.</p>
+            <h3 className="mt-6 text-lg font-semibold text-white">Request an itemized quote</h3>
+            <p className="mt-2 leading-7 text-gray-300">Ask for animation, flights, filming, editing and usage rights as separate items. See the <Link className="underline" href="/las-vegas-drone-show-cost">Las Vegas pricing guide</Link> before comparing proposals.</p>
+          </section>
+
+        <p className="my-8 text-center">
+          <Link href="/corporate-experiential-marketing" className="text-white underline underline-offset-4">
+            Build an experiential marketing brief for your drone show
+          </Link>
+        </p>
           {/* Lower image (like your other pages) */}
           <div className="w-full flex justify-center mt-10 mb-12">
             <img

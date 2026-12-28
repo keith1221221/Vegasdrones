@@ -238,6 +238,11 @@ export default function July4thDroneShowsPage() {
               </div>
             </section>
 
+            <p className="my-8 text-center">
+              <Link href="/drone-show-environmental-impact" className="text-white underline underline-offset-4">
+                Compare July Fourth smoke, noise and cleanup with our environmental guide
+              </Link>
+            </p>
             {/* CTA */}
             <div className="text-center mt-10">
               <Link

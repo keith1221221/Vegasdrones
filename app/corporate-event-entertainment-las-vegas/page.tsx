@@ -261,6 +261,7 @@ export default function CorporateEventsPage() {
           </p>
         </div>
       </div>
-    </main>
+    <p className="my-8 text-center"><Link className="underline" href="/corporate-experiential-marketing">Build an experiential marketing brief</Link></p>
+</main>
   );
 }

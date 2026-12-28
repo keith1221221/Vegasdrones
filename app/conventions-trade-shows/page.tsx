@@ -287,7 +287,8 @@ export default function ConventionsPage() {
             </div>
           </div>
         </section>
-      </main>
+      <p className="my-8 text-center"><Link className="underline" href="/product-launch-drone-shows">Plan a product launch drone show</Link></p>
+</main>
     </div>
   );
 }

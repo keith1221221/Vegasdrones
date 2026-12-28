@@ -146,13 +146,20 @@ export default function EventsPage() {
           </h2>
 
           <p className="text-gray-300 leading-relaxed max-w-3xl mx-auto mb-10">
-            Start here, then jump into the page that matches your event. Each category is
-            built to convert: clear outcomes, venue fit, and what we can put in the sky.
+            Choose your event below or{" "}
+            <Link href="/drone-show-entertainment" className="text-white underline underline-offset-4">
+              compare four drone show ideas
+            </Link>{" "}
+            to see how a reveal, countdown, surprise or finale could fit your schedule.
           </p>
 
           {/* Branch links (create pages next) */}
           <section className="max-w-5xl mx-auto text-left mb-14">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <Link href="/casino-resort-drone-shows" className="rounded-2xl border border-white/10 bg-white/5 p-6 transition hover:bg-white/10">
+                <div className="font-orbitron text-xl text-white mb-2">Casinos &amp; Resorts</div>
+                <p className="text-gray-300">Plan a VIP dinner finale, a property anniversary or a recurring weekend show.</p>
+              </Link>
               <Link
                 href="/corporate-events"
                 className="group rounded-2xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition"

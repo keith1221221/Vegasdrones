@@ -1,3 +1,4 @@
+import PriceMatch from "@/components/PriceMatch";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Script from "next/script";
@@ -114,6 +115,7 @@ export default function LasVegasDroneShowCostPage() {
           <p className="mt-4 text-sm text-gray-400">Share your date, venue, and ideas. We’ll recommend a show that fits.</p>
         </section>
 
+        <PriceMatch />
         <section className="mt-20 grid gap-12 md:grid-cols-2">
           <div className="border-t border-white/15 pt-8">
             <h2 className="font-orbitron text-2xl font-bold text-white">Primary Pricing Factors</h2>
@@ -147,6 +149,16 @@ export default function LasVegasDroneShowCostPage() {
           </p>
         </section>
 
+        <section className="mx-auto my-14 max-w-4xl rounded-3xl border border-white/15 bg-white/5 p-6 text-left sm:p-9">
+            <h2 className="font-orbitron text-2xl font-bold text-white">How many drones should you price?</h2>
+            <h3 className="mt-6 text-lg font-semibold text-white">Compare the same artwork at two fleet sizes</h3>
+            <p className="mt-2 leading-7 text-gray-300">Ask for a preview of the same logo at 100 and 200 drones. If the lettering is hard to read, try the symbol alone before increasing the fleet. For a detailed reveal, request a second comparison at 300 and 500 drones. These are examples for quoting, not guaranteed design capacities.</p>
+            <h3 className="mt-6 text-lg font-semibold text-white">How much space will the show need?</h3>
+            <p className="mt-2 leading-7 text-gray-300">A drone count alone cannot tell you whether a site fits. Send a marked map with the guest viewing area, proposed launch space, buildings and access roads. Ask the operator to show which areas would need to stay clear and for how long.</p>
+            <h3 className="mt-6 text-lg font-semibold text-white">What changes for a series?</h3>
+            <p className="mt-2 leading-7 text-gray-300">For a <Link href="/casino-resort-drone-shows" className="underline">recurring casino show</Link>, compare the total for four dates with the cost of one performance. Separate the reusable design work from the crew, travel and setup required each night.</p>
+          </section>
+<p className="mt-8 text-center"><Link className="underline" href="/how-to-choose-a-drone-show-company">Compare vendor proposals and download the worksheet</Link></p>
         <div className="mt-16 flex flex-wrap justify-center gap-4">
           <Link
             href="/contact"
