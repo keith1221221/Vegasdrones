@@ -10,7 +10,7 @@ const BRAND_RED_LIGHT = "#FF6A6A";
 export const metadata: Metadata = {
   title: "Drone Shows vs Fireworks | Las Vegas Event Comparison | Vegas Drones",
   description:
-    "Comparing drone shows vs fireworks for Las Vegas events? Compare cost, custom visuals, sound, venue space, weather, and planning requirements before choosing your event finale.",
+    "Compare drone shows and fireworks for Las Vegas events: cost, sound, air-quality planning, custom visuals, venue space, weather, and questions to ask each provider.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Drone Shows vs Fireworks | Vegas Drones",
@@ -93,6 +93,22 @@ export default function DroneShowsVsFireworksPage() {
         <section className="mt-16 grid gap-6 md:grid-cols-2">
           <article className="rounded-3xl border border-white/15 bg-white/5 p-7"><h2 className="font-orbitron text-2xl font-bold">When a drone show fits</h2><ul className="mt-5 list-disc space-y-3 pl-5 text-gray-300"><li>A brand launch needs a recognizable logo or product story.</li><li>A wedding calls for names, a date, or personal imagery.</li><li>A community celebration wants its identity built into the finale.</li><li>The audience has a suitable viewing angle for planned formations.</li></ul></article>
           <article className="rounded-3xl border border-white/15 bg-white/5 p-7"><h2 className="font-orbitron text-2xl font-bold">When fireworks fit</h2><ul className="mt-5 list-disc space-y-3 pl-5 text-gray-300"><li>The goal is a traditional burst-and-sound finale.</li><li>Detailed logos or readable messages are not central to the brief.</li><li>The venue can accommodate a professional display’s site requirements.</li><li>The organizer has confirmed the production with a qualified provider.</li></ul></article>
+        </section>
+
+        <section className="mt-16" aria-labelledby="air-quality-heading">
+          <h2 id="air-quality-heading" className="font-orbitron text-3xl font-bold">How should a Las Vegas resort compare drone shows and fireworks for air quality?</h2>
+          <p className="mt-5 leading-8 text-gray-300">Compare the actual production, site conditions, and guest viewing areas. An LED-only drone show does not use pyrotechnic bursts, but that alone does not establish a total environmental advantage. Ask each provider what its proposed show involves, what evidence supports its claims, and what cleanup and operational planning the venue needs.</p>
+          <p className="mt-4 leading-8 text-gray-300">At a resort or convention venue, include guest areas, pools, landscaping, building air intakes, neighboring properties, and event timing in the discussion. Separate measured findings from estimates and marketing claims. Evidence from another location may not describe your property or the conditions on your event date.</p>
+          <h3 className="mt-7 text-xl font-semibold">Questions for both providers</h3>
+          <ul className="mt-4 list-disc space-y-3 pl-6 leading-7 text-gray-300">
+            <li>What equipment, vehicles, generators, materials, and energy sources are included in the proposal?</li>
+            <li>What smoke, residue, waste, or retrieval work should the venue plan for, and who handles cleanup?</li>
+            <li>How will the team review weather and the relationship between the show area and guest spaces?</li>
+            <li>What measurements or documented observations from a comparable production support the comparison?</li>
+            <li>What will be recorded after the event so the venue can evaluate the result?</li>
+          </ul>
+          <p className="mt-5 leading-8 text-gray-300">For example, a resort planning a convention finale can ask both providers to review the same site plan and describe their proposed setup and cleanup. That creates a useful comparison before selecting an effect or making environmental claims about the event.</p>
+          <Link href="/las-vegas-drone-show-venues" className="mt-4 inline-flex min-h-11 items-center underline underline-offset-4">Review Las Vegas venue planning considerations →</Link>
         </section>
 
         <section className="mt-16 rounded-3xl border border-white/15 p-7 sm:p-9"><h2 className="font-orbitron text-3xl font-bold">Start with the venue, especially in Las Vegas</h2><p className="mt-5 leading-8 text-gray-300">A large lawn or an open skyline does not automatically make a site suitable. For a drone show, we review the exact location, launch and recovery space, audience separation, viewing angles, and airspace before confirming feasibility. A venue booking is not flight approval.</p><p className="mt-4 leading-8 text-gray-300">The FAA treats operational waivers and airspace authorizations as separate requirements where applicable. For example, operating multiple drones with one remote pilot requires an appropriate waiver. Requirements depend on the proposed operation.</p><a href="https://www.faa.gov/uas/commercial_operators/part_107_waivers" className="mt-4 inline-flex min-h-11 items-center underline underline-offset-4">FAA guidance on Part 107 waivers ↗</a><p className="mt-4 leading-8 text-gray-300">For fireworks, have the display provider review the discharge area, spectator separation, fallout considerations, and applicable local requirements. OSHA’s professional-display guidance addresses site planning and separation.</p><a href="https://www.osha.gov/sites/default/files/display_guidelines.pdf" className="mt-3 inline-flex min-h-11 items-center underline underline-offset-4">OSHA display-fireworks site guidance (PDF) ↗</a></section>

@@ -8,6 +8,7 @@ const BRAND_RED_LIGHT = "#FF6A6A";
 const SITE_URL = "https://www.vegasdrones.com";
 const PAGE_PATH = "/corporate-events";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
+const FILMING_ANSWER = "Plan camera positions, formation-reveal cues, and delivery formats before show night. Coordinate with the venue and show operator, capture both the full sky composition and audience reaction from agreed positions, and prepare vertical and horizontal edits for the channels you intend to use.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -84,6 +85,11 @@ export default function CorporateEventsPage() {
     "@type": "FAQPage",
     "@id": `${PAGE_URL}#faq`,
     mainEntity: [
+      {
+        "@type": "Question",
+        name: "How do you film a corporate drone show for social media?",
+        acceptedAnswer: { "@type": "Answer", text: FILMING_ANSWER },
+      },
       {
         "@type": "Question",
         name: "Can you display our logo or messaging during a corporate event?",
@@ -204,6 +210,28 @@ export default function CorporateEventsPage() {
             smoothly, safely, and on schedule — with professional execution from start
             to finish.
           </p>
+        </section>
+
+        <section className="mb-12 text-left max-w-3xl mx-auto" aria-labelledby="filming-heading">
+          <h2 id="filming-heading" className="text-3xl font-bold text-[#FF3B3B] mb-4 font-orbitron">
+            How do you film a corporate drone show for social media?
+          </h2>
+          <p className="text-gray-300 leading-8">{FILMING_ANSWER}</p>
+          <h3 className="mt-7 text-xl font-semibold">Before the show</h3>
+          <ul className="mt-4 list-disc space-y-3 pl-6 leading-7 text-gray-300">
+            <li>Choose the main story: a product reveal, sponsor moment, company milestone, or event finale.</li>
+            <li>Agree on unobstructed filming positions and access with the venue. Keep camera crews within the agreed audience and production areas.</li>
+            <li>Share the formation sequence and reveal cues with the camera team so the logo or message is recorded in full.</li>
+            <li>Define vertical and horizontal deliverables, turnaround expectations, credits, and permission to use the footage and brand assets.</li>
+          </ul>
+          <h3 className="mt-7 text-xl font-semibold">During capture and editing</h3>
+          <p className="mt-4 text-gray-300 leading-8">Keep a wide view that contains the full formation, then add audience reactions and venue context where agreed. Check focus and exposure before the reveal rather than relying on automatic settings throughout. If multiple cameras are available, assign different shots so the main formation remains covered.</p>
+          <p className="mt-4 text-gray-300 leading-8">A resort product launch might need a vertical social clip, a horizontal event recap, and a version with captions for silent playback. Plan those crops before capture, preserve readable logos, and confirm usage rights for any added music. These are planning options, not a promise that every production package includes filming or editing.</p>
+          <p className="mt-4 text-gray-300 leading-8">Ask prospective providers to show actual footage from a comparable event and explain who handles capture, editing, file delivery, and usage permissions.</p>
+          <div className="mt-5 flex flex-wrap gap-x-6">
+            <Link href="/blog/amazon-prime-the-boys-drone-show" className="inline-flex min-h-11 items-center underline underline-offset-4">See a branded show example →</Link>
+            <Link href="/contact?source=corporate-filming-guide" className="inline-flex min-h-11 items-center underline underline-offset-4">Discuss your show and content brief →</Link>
+          </div>
         </section>
 
         {/* CTA */}
