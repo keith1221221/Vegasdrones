@@ -43,7 +43,8 @@ const show = {
     "heading": "Planning a holiday event for your town?",
     "paragraphs": [
       "Start with what people already love about the place. A local landmark, a mascot, a pastime or the town’s own name can sit right beside Santa and the snowflakes.",
-      "Vegas Drones is based in Las Vegas and creates custom drone shows for parades, tree lightings, festivals and private events in Nevada, California and beyond."
+      "Vegas Drones is based in Las Vegas and creates custom drone shows for parades, tree lightings, festivals and private events in Nevada, California and beyond.",
+      "Produced by Vegas Drones in collaboration with Sky Harmony Drone Shows."
     ]
   },
   "photos": [

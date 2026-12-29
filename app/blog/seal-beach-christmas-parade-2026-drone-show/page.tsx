@@ -43,7 +43,8 @@ const show = {
     "heading": "Already have a theme? Start there.",
     "paragraphs": [
       "Most community events choose a theme months ahead. A drone show can put those exact words and pictures in the sky, so the show feels like part of the event instead of an extra.",
-      "Vegas Drones is based in Las Vegas and creates custom drone shows for parades, tree lightings, festivals and private events in Nevada, California and beyond."
+      "Vegas Drones is based in Las Vegas and creates custom drone shows for parades, tree lightings, festivals and private events in Nevada, California and beyond.",
+      "Produced by Vegas Drones in collaboration with Sky Harmony Drone Shows."
     ]
   },
   "photos": [
