@@ -106,6 +106,17 @@ const posts: Post[] = [
     visualCaption: "Holiday-themed Las Vegas Strip promotion and event invite",
   },
   {
+    title: "Seal Beach Christmas Parade 2025: A Beach Town Holiday Drone Show",
+    description: "See how 155 drones brought a surfing snowman, a skateboarding Santa and Seal Beach’s own name to the city’s 2025 Christmas Parade night.",
+    href: "/blog/seal-beach-christmas-parade-2025-drone-show",
+    dateLabel: "December 2025",
+    tag: "Recap",
+    readingTime: "3 min read",
+    image: "/shows/seal-beach-christmas-parade-2025-drone-show/seal-beach.jpg",
+    visualLabel: "Seal Beach · California",
+    visualCaption: "155 drones bringing a beach town’s Christmas to the sky",
+  },
+  {
     title: "Why Venues Are Choosing Drone Light Shows Over Fireworks",
     description:
       "Safety, faster setup, smaller safety zones, cleaner operations, and sponsor-ready branding — why drone shows are the upgrade venues want.",
