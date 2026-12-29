@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/labor-day-drone-shows",
     "/christmas-drone-light-shows",
     "/blog",
+    "/blog/seal-beach-christmas-parade-2026-drone-show",
     "/blog/seal-beach-christmas-parade-2025-drone-show",
     "/blog/college-of-american-pathologists-drone-show-las-vegas",
     "/blog/pioche-labor-day-2026-drone-show",

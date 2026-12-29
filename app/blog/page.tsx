@@ -41,6 +41,17 @@ type Post = {
 
 const posts: Post[] = [
   {
+    title: "Seal Beach Christmas Parade 2026: A Red, White and Blue Drone Show",
+    description: "See how 160 drones opened Seal Beach’s 2026 Christmas Parade night with a seal in a Santa hat, a waving flag, an eagle and an overstuffed stocking.",
+    href: "/blog/seal-beach-christmas-parade-2026-drone-show",
+    dateLabel: "December 2026",
+    tag: "Recap",
+    readingTime: "3 min read",
+    image: "/shows/seal-beach-christmas-parade-2026-drone-show/seal-in-santa-hat.jpg",
+    visualLabel: "Seal Beach · California",
+    visualCaption: "160 drones turning a parade theme into a show",
+  },
+  {
     title: "150 Drones Celebrate the College of American Pathologists Foundation",
     description: "Custom CAP Foundation lettering, a pathology heart, and two clips from the 150-drone show at the INDUSTRIAL in Las Vegas.",
     href: "/blog/college-of-american-pathologists-drone-show-las-vegas",
