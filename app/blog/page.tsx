@@ -41,6 +41,17 @@ type Post = {
 
 const posts: Post[] = [
   {
+    title: "Lake Havasu Boat Parade of Lights 2026: London Bridge in Drones",
+    description: "See how 160 drones opened Lake Havasu City’s 2026 Boat Parade of Lights weekend with London Bridge, a palm tree, Santa and a teddy bear with a candy cane.",
+    href: "/blog/lake-havasu-boat-parade-of-lights-2026-drone-show",
+    dateLabel: "December 2026",
+    tag: "Recap",
+    readingTime: "3 min read",
+    image: "/shows/lake-havasu-boat-parade-of-lights-2026-drone-show/london-bridge.jpg",
+    visualLabel: "Lake Havasu City · Arizona",
+    visualCaption: "160 drones and a bridge made of light",
+  },
+  {
     title: "A Drone Show Over the Magical Forest: 160 Drones for Opportunity Village",
     description: "See the 160-drone holiday show Vegas Drones donated to Opportunity Village’s Magical Forest in Las Vegas on December 19, 2026.",
     href: "/blog/opportunity-village-magical-forest-2026-drone-show",

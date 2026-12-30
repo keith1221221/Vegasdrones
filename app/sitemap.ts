@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/labor-day-drone-shows",
     "/christmas-drone-light-shows",
     "/blog",
+    "/blog/lake-havasu-boat-parade-of-lights-2026-drone-show",
     "/blog/opportunity-village-magical-forest-2026-drone-show",
     "/blog/seal-beach-christmas-parade-2026-drone-show",
     "/blog/seal-beach-christmas-parade-2025-drone-show",

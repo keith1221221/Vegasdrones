@@ -125,6 +125,7 @@ export default function NationwideDroneShowsPage() {
           <h3 className="mt-2 text-xl font-bold">Boat Parade of Lights weekend, December 2026</h3>
           <p className="mt-3 max-w-3xl leading-7 text-gray-300">With strong wind forecast for Saturday, we moved the show up to Friday night so it could still fly.</p>
           <p className="mt-3 text-sm text-gray-400">In collaboration with Sky Harmony Drone Shows.</p>
+          <Link href="/blog/lake-havasu-boat-parade-of-lights-2026-drone-show" className={`${textLink} mt-3 mr-6`}>See the Lake Havasu show</Link>
           <a href="https://www.youtube.com/watch?v=55qI1yqFUzk" target="_blank" rel="noopener noreferrer" className={`${textLink} mt-3`}>Watch RiverScene Magazine’s video</a>
         </div>
       </section>
