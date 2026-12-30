@@ -41,7 +41,8 @@ const show = {
     {
       "heading": "Moved up a night for the wind",
       "paragraphs": [
-        "The forecast called for strong wind on Saturday, so we moved the show to Friday. That kept it part of the weekend, on the same night people came out to see the decorated boats up close."
+        "We planned to fly on Saturday, the night of the boat parade, and we were prepared to if the weather had cooperated. But the forecast called for strong wind, so we moved the show up to Friday.",
+        "That kept it part of the weekend, on the same night people came out to see the decorated boats up close."
       ]
     }
   ],
