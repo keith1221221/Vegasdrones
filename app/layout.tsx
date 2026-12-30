@@ -133,6 +133,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       { "@type": "State", name: "Colorado" },
       { "@type": "State", name: "Oregon" },
       { "@type": "State", name: "Idaho" },
+      { "@type": "Country", name: "United States" },
     ],
     serviceType: [
       "Drone light shows",

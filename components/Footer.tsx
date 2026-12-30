@@ -12,7 +12,7 @@ export default function Footer() {
               Vegas Drones
             </h3>
             <p className="text-sm sm:text-base text-gray-400">
-              Las Vegas-based drone light shows. Traveling for events in California, Arizona, Utah, New Mexico, Colorado, Oregon, and Idaho.
+              Las Vegas-based drone light shows. Traveling for events nationwide.
             </p>
           </div>
 

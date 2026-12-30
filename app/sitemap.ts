@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes = [
     "/",
+    "/nationwide-drone-shows",
     "/california-drone-shows",
     "/arizona-drone-shows",
     "/utah-drone-shows",

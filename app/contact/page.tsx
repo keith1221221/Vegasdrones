@@ -225,7 +225,7 @@ export default function Contact() {
         </p>
 
         <p className="mt-4 font-semibold text-white">
-          {markets[formData.market] ? `Planning a ${markets[formData.market]} show? Include your city and venue so we can review feasibility and travel logistics.` : "Headquartered in Las Vegas. No travel fees for Las Vegas shows. We also travel for events in California, Arizona, Utah, New Mexico, Colorado, Oregon, and Idaho. Travel and logistics are scoped in your quote."}
+          {markets[formData.market] ? `Planning a ${markets[formData.market]} show? Include your city and venue so we can review feasibility and travel logistics.` : "Headquartered in Las Vegas. No travel fees for Las Vegas shows. We also fly nationwide. Include your city and venue, and we’ll scope travel and logistics in your quote."}
         </p>
 
         <PriceMatch contact />
