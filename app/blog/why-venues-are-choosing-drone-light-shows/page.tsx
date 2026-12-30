@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Why Venues Are Choosing Drone Light Shows Over Fireworks | Vegas Drones",
   description:
     "Event venues are replacing fireworks with drone light shows for better safety, faster setup, smaller safety zones, and easier operations.",
+  alternates: { canonical: "https://www.vegasdrones.com/blog/why-venues-are-choosing-drone-light-shows" },
 };
 
 export default function WhyVenuesDroneShows() {

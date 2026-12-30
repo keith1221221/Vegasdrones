@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 
 const SITE_URL = "https://www.vegasdrones.com";
-const PAGE_PATH = "/christmas-drone-shows";
+const PAGE_PATH = "/christmas-drone-light-shows";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const BRAND_RED = "#FF3B3B";

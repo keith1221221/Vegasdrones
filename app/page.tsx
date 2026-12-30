@@ -23,7 +23,7 @@ const BRAND_RED_LIGHT = "#FF6A6A";
 // ─── SEO Metadata ────────────────────────────────────────────
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Vegas Drones | Las Vegas Drone Light Show Company",
+  title: "Hire a Las Vegas Drone Light Show Company | Vegas Drones",
   description:
     "Vegas Drones is Las Vegas's premier drone light show company. FAA-authorized, locally based, producing custom shows in Las Vegas and nationwide. Request event pricing.",
   keywords: [
