@@ -8,7 +8,7 @@ const show = {
   "month": "December 2026",
   "title": "Lake Havasu Boat Parade of Lights 2026: London Bridge in Drones",
   "description": "See how 160 drones opened Lake Havasu City’s 2026 Boat Parade of Lights weekend with London Bridge, a palm tree, Santa and a teddy bear with a candy cane.",
-  "intro": "On December 11, 2026, the night before the boats paraded, 160 drones lit up the sky over Lake Havasu City. They spelled out the city’s name, then drew the landmark everyone there knows: London Bridge.",
+  "intro": "Some shows stay with you, and Lake Havasu is one of them. On December 11, 2026, we flew 160 drones over Lake Havasu City to open Boat Parade of Lights weekend, and the community made us feel welcome from the start.",
   "facts": [
     {
       "label": "Fleet",
@@ -25,31 +25,31 @@ const show = {
   ],
   "sections": [
     {
-      "heading": "A welcome made for Havasu",
+      "heading": "Thank you, Lake Havasu",
       "paragraphs": [
-        "The show opened with “Welcome to,” then “Lake Havasu,” then “Parade of Lights” in red, gold and green, with small stars around the words.",
-        "London Bridge came next. Its arches and railings stretched across the sky, just as the real bridge crosses the Bridgewater Channel."
+        "What we’ll remember most is the support. So many people got behind this show, and we felt it the whole way through. To the organizers, the volunteers, the local media and everyone who came out to watch: thank you.",
+        "We wanted the show to feel like it belonged to Havasu. That’s why we put the city’s name and London Bridge in the sky, along with a palm tree dressed up for the holidays."
       ]
     },
     {
-      "heading": "Holiday favorites, desert style",
+      "heading": "Ready for both nights",
       "paragraphs": [
-        "A snow globe, Santa, a menorah, a snowman and a gingerbread man each took a turn. So did a palm tree strung with colored lights, which felt right for a holiday on the river.",
-        "Later, a teddy bear lifted a candy cane for a taste. Then a ring of giant candy canes folded inward to make a flower."
+        "The original plan was Saturday, the night of the boat parade. When the forecast called for strong wind, we moved the show up to Friday and got it in the air.",
+        "We were prepared to fly both nights if a window presented itself. Saturday’s weather didn’t cooperate, but we were ready.",
+        "A change like that only works when everyone pulls together, and they did."
       ]
     },
     {
-      "heading": "Moved up a night for the wind",
+      "heading": "A great event to be part of",
       "paragraphs": [
-        "We planned to fly on Saturday, the night of the boat parade, and we were prepared to if the weather had cooperated. But the forecast called for strong wind, so we moved the show up to Friday.",
-        "That kept it part of the weekend, on the same night people came out to see the decorated boats up close."
+        "The Boat Parade of Lights is a tradition people here clearly love. Families, neighbors and visitors come together on the water, and the boats are decorated with real care. We were proud to be a small part of it, and we’d love to come back."
       ]
     }
   ],
   "closing": {
-    "heading": "What does your town put on its postcards?",
+    "heading": "Bringing a community together?",
     "paragraphs": [
-      "A bridge, a lighthouse, a mascot or a mountain can become the moment people remember. When we plan a community show, we like to start with what makes the place itself.",
+      "Nights like this are why we do what we do. If your town has a tradition people look forward to all year, we’d love to help you add to it.",
       "Vegas Drones is based in Las Vegas and creates custom drone shows for parades, festivals, cities and resorts in Arizona and across the country.",
       "Produced by Vegas Drones in collaboration with Sky Harmony Drone Shows. Photos and video by La’Erica Conner-Sims."
     ]
